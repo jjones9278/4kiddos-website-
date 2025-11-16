@@ -1,0 +1,32 @@
+<?php
+
+namespace App\Models;
+
+use App\Enums\PaymentMethod;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Payment extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'order_id',
+        'payment_amount',
+        'payment_status',
+        'payment_method',
+        'transaction_id',
+    ];
+
+    protected $casts = [
+        'payment_amount' => 'decimal:2',
+        'payment_method' => PaymentMethod::class,
+    ];
+
+    // Relationship: A payment belongs to one order
+    public function order()
+    {
+        return $this->belongsTo(Order::class);
+    }
+}
+

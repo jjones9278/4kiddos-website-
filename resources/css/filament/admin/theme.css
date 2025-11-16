@@ -1,0 +1,355 @@
+@import '../../../../vendor/filament/filament/resources/css/index.css';
+
+/* .fi-simple-layout{ */
+/*      @apply */
+/* }
+.fi-simple-main-ctn{
+    @apply justify-start bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 text-white;
+}
+.fi-simple-main{
+        @apply w-full rounded-none h-screen m-0 flex justify-center items-center;
+
+        & .fi-simple-page{
+                @apply w-full;
+        }
+
+}
+.fi-simple-layout{
+        @apply flex justify-between;
+} */
+
+/* THIS WORKS PERFECTLY - WITHOUT MATERIAL DESIGN */
+
+/* Custom styles can be added below */
+ .fi-sidebar {
+    @apply bg-gradient-to-b from-primary-700 to-primary-800;
+}
+
+.fi-sidebar-header {
+    @apply bg-primary-800/50;
+} 
+
+/* Give sidebar items white text and icons by default */
+ .fi-sidebar-item {
+    @apply text-white;
+}
+
+.fi-sidebar-item svg.fi-sidebar-item-icon {
+    @apply text-white;
+}
+
+.fi-sidebar-item span.fi-sidebar-item-label {
+    @apply text-white;
+}
+
+/* Change text and icon color on hover, but keep background white */
+ .fi-sidebar-item:hover {
+    @apply bg-white text-gray-700 rounded-lg;
+}
+
+.fi-sidebar-item:hover svg.fi-sidebar-item-icon {
+    @apply text-gray-700;
+}
+
+.fi-sidebar-item:hover span.fi-sidebar-item-label {
+    @apply text-gray-700;
+} 
+
+/* Active sidebar item style - target both active classes */
+ .fi-sidebar-item.fi-active,
+.fi-sidebar-item-active {
+    @apply bg-primary-600;
+} 
+
+/* Target active item button */
+.fi-sidebar-item.fi-active .fi-sidebar-item-button,
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    @apply bg-transparent;
+}
+
+/* Target active item icon */
+ .fi-sidebar-item.fi-active svg.fi-sidebar-item-icon,
+.fi-sidebar-item-active svg.fi-sidebar-item-icon {
+    @apply text-white;
+} 
+
+/* Target active item label */
+ .fi-sidebar-item.fi-active span.fi-sidebar-item-label,
+.fi-sidebar-item-active span.fi-sidebar-item-label {
+    @apply text-white;
+}
+
+/* Make sure active item maintains style even when hovered */
+ .fi-sidebar-item.fi-active:hover,
+.fi-sidebar-item-active:hover {
+    @apply bg-primary-600;
+}
+
+.fi-sidebar-item.fi-active:hover .fi-sidebar-item-button,
+.fi-sidebar-item-active:hover .fi-sidebar-item-button {
+    @apply bg-transparent;
+}
+
+.fi-sidebar-item.fi-active:hover svg.fi-sidebar-item-icon,
+.fi-sidebar-item-active:hover svg.fi-sidebar-item-icon {
+    @apply text-white;
+}
+
+.fi-sidebar-item.fi-active:hover span.fi-sidebar-item-label,
+.fi-sidebar-item-active:hover span.fi-sidebar-item-label {
+    @apply text-white;
+}
+
+.fi-main-ctn {
+    @apply bg-gray-50;
+}
+
+/* Custom card styling */
+ .fi-card {
+    @apply rounded-xl border-0 shadow-md;
+}
+
+/* Custom button styling */
+ .fi-btn-primary {
+    @apply rounded-lg;
+} 
+
+/* Custom header styling */
+ /* .fi-header {
+    @apply bg-white shadow-sm;
+} */
+@layer base{
+    .fi-logo {
+        @apply text-gray-700;
+    }
+
+    .fi-sidebar-header .fi-logo{
+        @apply text-white;
+    }
+}
+
+span.fi-sidebar-group-label {
+    @apply text-white;
+} 
+
+
+/* ENDS HERE */
+
+/* MATERIAL DESING STYLES BEGINS */
+/* resources/css/filament.css */
+/* @import '../../vendor/filament/filament/resources/css/theme.css'; */
+
+/* Material Design inspired theme */
+/* @config './tailwind.config.js'; */
+
+/* Base colors and shadows */
+:root {
+    --md-shadow-sm: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    --md-shadow-md: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+    --md-shadow-lg: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+    --md-shadow-xl: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+    --md-transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+/* Sidebar styling */
+/* .fi-sidebar {
+    @apply bg-primary-700; */
+        /* @apply  bg-gradient-to-b from-primary-700 to-primary-800; */
+    /* box-shadow: var(--md-shadow-md);
+} */
+
+/* .fi-sidebar-header {
+    @apply bg-primary-800;
+} */
+
+/* Give sidebar items white text and icons by default */
+/* .fi-sidebar-item {
+    @apply text-white my-1 mx-2;
+    transition: var(--md-transition);
+} */
+
+/* .fi-sidebar-item svg.fi-sidebar-item-icon {
+    @apply text-white;
+}
+
+.fi-sidebar-item span.fi-sidebar-item-label {
+    @apply text-white;
+} */
+
+/* Change text and icon color on hover */
+/* .fi-sidebar-item:hover {
+    @apply bg-white text-gray-700 rounded-lg;
+    box-shadow: var(--md-shadow-sm);
+}
+
+.fi-sidebar-item:hover svg.fi-sidebar-item-icon {
+    @apply text-gray-700;
+}
+
+.fi-sidebar-item:hover span.fi-sidebar-item-label {
+    @apply text-gray-700;
+} */
+
+/* Active sidebar item style */
+/* .fi-sidebar-item.fi-active,
+.fi-sidebar-item-active {
+    @apply bg-primary-600 rounded-lg;
+    box-shadow: var(--md-shadow-sm);
+}
+
+.fi-sidebar-item.fi-active .fi-sidebar-item-button,
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    @apply bg-transparent;
+}
+
+.fi-sidebar-item.fi-active svg.fi-sidebar-item-icon,
+.fi-sidebar-item-active svg.fi-sidebar-item-icon {
+    @apply text-white;
+}
+
+.fi-sidebar-item.fi-active span.fi-sidebar-item-label,
+.fi-sidebar-item-active span.fi-sidebar-item-label {
+    @apply text-white;
+} */
+
+/* Material design card styling */
+/* .fi-card {
+    @apply rounded-lg border-0;
+    box-shadow: var(--md-shadow-sm);
+    transition: var(--md-transition);
+}
+
+.fi-card:hover {
+    box-shadow: var(--md-shadow-md);
+} */
+
+/* Material design button styling */
+.fi-btn {
+    @apply rounded-md font-medium uppercase tracking-wide;
+    transition: var(--md-transition);
+}
+
+.fi-btn-primary {
+    @apply shadow-md;
+}
+
+.fi-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--md-shadow-md);
+}
+
+.fi-btn:active {
+    transform: translateY(1px);
+}
+
+
+/* Ripple effect for buttons */
+.fi-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.fi-btn::after {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle, white 10%, transparent 10.01%);
+    background-repeat: no-repeat;
+    background-position: 50%;
+    transform: scale(10, 10);
+    opacity: 0;
+    transition: transform .5s, opacity 1s;
+}
+
+.fi-btn:active::after {
+    transform: scale(0, 0);
+    opacity: .3;
+    transition: 0s;
+}
+
+/* .fi-logo {
+    @apply text-white;
+} */
+
+/* span.fi-sidebar-group-label {
+    @apply text-white uppercase text-xs tracking-wider font-medium mt-4 mb-2;
+} */
+
+/* Main content area */
+.fi-main-ctn {
+    @apply bg-gray-50;
+}
+
+
+
+
+@layer components {
+    .custom-input-class {
+        @apply bg-gray-50 border border-gray-300 text-gray-900 focus:ring-primary-500 focus:border-primary-500 block w-full rounded-md;
+    }
+    
+    .custom-login-button {
+        @apply w-full py-2.5 px-4 flex justify-center items-center bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-md transition duration-150 ease-in-out;
+    }
+    
+    .custom-checkbox {
+        @apply h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-500;
+    }
+
+    .custom-checkbox-label {
+        @apply ml-2 block text-sm text-gray-700;
+    }
+}
+
+/* Override Filament's default form styles */
+.fi-input-wrapper {
+    @apply !mb-4;
+}
+
+.fi-btn-submit {
+    @apply custom-login-button !my-3;
+}
+
+.fi-input {
+    @apply custom-input-class;
+}
+
+.fi-checkbox {
+    @apply custom-checkbox;
+}
+
+.fi-checkbox-label {
+    @apply custom-checkbox-label;
+}
+
+.fi-fo-field-wrp-label {
+    @apply block mb-1.5 text-sm font-medium text-gray-900;
+}
+
+.fi-fo-field-wrp-error-message, 
+.fi-fo-field-wrp-hint {
+    @apply text-xs;
+}
+
+.fi-link {
+    @apply text-primary-600 hover:text-primary-500 hover:underline;
+}
+
+/* Helper class for the container */
+.login-card-container {
+    @apply w-full max-w-5xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden;
+}
+
+/* Fix input padding when you have an icon */
+.fi-input-wrp {
+    @apply relative;
+}
+
+.fi-input-wrp .fi-input-suffix {
+    @apply absolute right-3 top-2.5 z-10 text-gray-400;
+}
